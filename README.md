@@ -8,11 +8,10 @@ This is where you can follow the journey.
 ## School Projects
 
 ### Linux
-- [linux-access-control-lab](https://github.com/derarkalil00-code/linux-access-control-lab) – Hands-on lab with Linux users, groups and file permissions
+- Coming soon
 
 ### Python
-- [bumle-log-analyse](https://github.com/derarkalil00-code/bumle-log-analyse) – Log monitoring for Bumle Business, 1st semester project
-- [bumlebusiness](https://github.com/Jackiedk100/bumlebusiness) – Group project, my contribution: 15 commits
+- [bumlebusiness](https://github.com/Jackiedk100/bumlebusiness) – Group project, 1st semester. Log monitoring for Bumle Business
 
 ### Network
 - Coming soon
@@ -22,7 +21,7 @@ This is where you can follow the journey.
 ## Personal Projects
 Things I build in my free time, just because I want to learn.
 
-- [CyberShield](https://github.com/derarkalil00-code/CyberShield) – System for registering and handling cybersecurity incidents
+- Coming soon
 
 ---
 
@@ -34,4 +33,6 @@ What I'm working on right now:
 - Computer architecture
 - Python
 
+---
 
+Thanks for stopping by.
