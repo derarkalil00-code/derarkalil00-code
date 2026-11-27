@@ -11,7 +11,7 @@ This is where you can follow the journey.
 - Coming soon
 
 ### Python
-- [bumlebusiness](https://github.com/Jackiedk100/bumlebusiness) – Group project, 1st semester. Log monitoring for Bumle Business
+- [bumle-log-analysis](https://github.com/derarkalil00-code/bumle-log-analysis) – Log analysis tool that detects brute force attacks. Team project, 1st semester
 
 ### Network
 - Coming soon
